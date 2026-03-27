@@ -7,8 +7,17 @@ resource "aws_instance" "devops_server" {
   instance_type = "t2.micro"
 
   tags = {
-    Name = "DevOps-Assignment-Server"
+    Name = "DevOps-Assignment"
   }
 }
 
-provider "
+resource "aws_security_group" "allow_app" {
+  name = "allow_app"
+
+  ingress {
+    from_port   = 3000
+    to_port     = 3000
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+}

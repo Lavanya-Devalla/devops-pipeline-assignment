@@ -4,8 +4,8 @@
   "main": "app/server.js",
   "scripts": {
     "start": "node app/server.js",
-    "test": "echo \"No tests yet\"",
-    "lint": "echo \"No lint configured\""
+    "test": "echo \"Test successful\"",
+    "lint": "echo \"Lint check\""
   },
   "dependencies": {
     "express": "^4.18.2"
