@@ -10,3 +10,5 @@ resource "aws_instance" "devops_server" {
     Name = "DevOps-Assignment-Server"
   }
 }
+
+provider "
